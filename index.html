@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Achilles Portfolio</title>         
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ==== Font Awesome Icons ==== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- ==== Header ==== -->
+  <header>
+    <h2 class="logo"><span>A</span>ki.</h2>
+    <nav class="navigation">
+      <a href="#">HOME</a>
+      <a href="#about">ABOUT</a>
+      <a href="#Info">INFO</a>
+      <a href="#tech-stack">TECH STACK</a>
+      <a href="#services">SERVICES</a>
+      <a href="#stats">STATS</a>
+      <a href="#education">EDUCATION</a>
+      <a href="#testimonials">TESTIMONIALS</a>
+      <a href="#contact">Let's Talk</a>
+    </nav>
+
+    <!-- ==== Theme toggle ==== -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+  </header>
+
+  <!-- ==== HOME SECTION ==== -->
+  <section class="home">
+    <div class="home-container">
+      <div class="home-image">
+        <img src="images/AKI1.jpg" alt="Achilles Mella">
+      </div>
+      <div class="home-text">
+        <h3>Hi</h3>
+        <h1>I'm <span>Achilles</span></h1>
+        <h2>Software Developer & Video Editor</h2>
+        <p>
+          I am a versatile professional with dual expertise in software development and video editing. 
+          I bring creativity and technical skill together to deliver impactful digital solutions.
+        </p>
+        <div class="Home_buttons">
+          <a href="#contact" class="btn primary">Hire Me</a>
+          <a href="#Infos" class="btn secondary">See Projects</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== ABOUT SECTION ==== -->
+  <section class="about" id="about">
+    <div class="about-image">
+      <img src="images/aki.jpg" alt="Achilles Mella">
+    </div>
+    <div class="about-desc">
+      <h1>About Me</h1>
+      <h2>Software Engineer | Video Editor</h2>
+      <p>
+        Hello there! I’m Achilles, a passionate software engineer with a knack for turning ideas into functional and efficient code. 
+        With a strong background in both software development and video editing, I bring creativity and technical expertise together 
+        to deliver impactful digital solutions.
+      </p>
+      <div class="about-personal-info">
+        <p><strong>Name:</strong> Achilles Mella</p>
+        <p><strong>Email:</strong> Aki@gmail.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== INFO / PROJECTS ==== -->
+  <section id="Info">
+    <h1 id="Section">INFO</h1>
+    <div id="Project_row">
+      <div id="Project-col" data-aos="fade-up">
+        <h2>Resume</h2>
+        <div class="box">
+          <div id="image">
+            <a href="assets/RESUME.pdf"><img src="images/Cover.png" alt="Resume Cover" /></a>
+          </div>
+        </div>
+      </div>
+      <div id="Project-col" data-aos="fade-up">
+        <h2>Recent Project</h2>
+        <div class="box">
+          <div id="image">
+            <a href="assets/Mella_Achilles_website_project/Index.html">
+              <img src="images/website.gif" alt="Website Project" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <div id="Project-col" data-aos="fade-up">
+        <h2>Video Edits</h2>
+        <div class="box">
+          <div id="image">
+            <img src="images/video.gif" alt="Video Edits" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== TECH STACK ==== -->
+  <section class="tech-stack" id="tech-stack">
+    <h1 id="Section">My Tech Stack</h1>
+    <div class="tech-container">
+      <div class="card-box"><i class="fa-brands fa-html5"></i><p>HTML5</p></div>
+      <div class="card-box"><i class="fa-brands fa-css3-alt"></i><p>CSS3</p></div>
+      <div class="card-box"><i class="fa-brands fa-js"></i><p>JavaScript</p></div>
+      <div class="card-box"><i class="fa-brands fa-python"></i><p>Python</p></div>
+      <div class="card-box"><i class="fa-brands fa-react"></i><p>React</p></div>
+      <div class="card-box"><i class="fa-solid fa-video"></i><p>Premiere Pro</p></div>
+    </div>
+  </section>
+
+  <!-- ==== SERVICES ==== -->
+  <section class="services-section" id="services">
+    <h1 id="Section">Our Services</h1>
+    <div class="services-container">
+      <div class="service-card">
+        <div class="icon"><i class="fas fa-pencil-ruler"></i></div>
+        <h3>UI/UX Design</h3>
+        <p>I design intuitive and visually appealing user interfaces that ensure seamless user experiences across all platforms.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon"><i class="fas fa-code"></i></div>
+        <h3>Web Development</h3>
+        <p>I build responsive, modern, and optimized websites using the latest technologies to bring your ideas to life.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon"><i class="fas fa-cogs"></i></div>
+        <h3>Software Engineering</h3>
+        <p>I develop scalable and efficient software solutions tailored to meet client needs and solve real-world problems.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== STATS ==== -->
+  <section class="stats" id="stats">
+    <h1 id="Section">My Stats</h1>
+    <div class="services-container">
+      <div class="stat"><h2>20+</h2><p>Projects Completed</p></div>
+      <div class="stat"><h2>5+</h2><p>Years of Experience</p></div>
+      <div class="stat"><h2>15+</h2><p>Happy Clients</p></div>
+    </div>
+  </section>
+
+  <!-- ==== EDUCATION ==== -->
+  <section class="education" id="education" data-aos="fade-up">
+    <h1 id="Section">EDUCATION</h1>
+    <ul>
+      <li><div class="info-table"><h3>High School</h3><p>Agusuan National Highschool (Graduate With High Honors)</p></div></li>
+      <li><div class="info-table"><h3>Senior High School</h3><p>Agusuan National Highschool (Graduate With High Honors)</p></div></li>
+      <li><div class="info-table"><h3>Graduate</h3><p>Caraga State University (Master of Science in Computer Science)</p></div></li>
+    </ul>
+  </section>
+
+  <!-- ==== TESTIMONIALS ==== -->
+  <section class="testimonials" id="testimonials">
+    <h1 id="Section">Testimonials</h1>
+    <div class="testimonials-container">
+      <div class="testimonial"><p>"Achilles is a highly skilled developer who always delivers on time!"</p><h4>- Client A</h4></div>
+      <div class="testimonial"><p>"Amazing video edits, very professional and creative."</p><h4>- Client B</h4></div>
+      <div class="testimonial"><p>"A pleasure to work with, combines technical skills with creativity."</p><h4>- Client C</h4></div>
+    </div>
+  </section>
+
+  <!-- ==== CONTACT ==== -->
+  <section class="contact-section" id="contact">
+    <div class="contact-container">
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <h2>Get In Touch</h2>
+        <p><i class="fas fa-envelope"></i> Aki@gmail.com</p>
+        <p><i class="fas fa-phone"></i> +63 912 345 6789</p>
+        <p><i class="fas fa-map-marker-alt"></i> Manila, Philippines</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+        </div>
+      </div>
+      <!-- ==== Contact Form ==== -->
+      <div class="contact-form">
+        <h2>Send Me a Message</h2>
+        <form>
+          <input type="text" class="text-box" placeholder="Your Name" required />
+          <input type="email" class="text-box" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" required></textarea>
+          <button type="submit" class="send-btn">Send</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== FOOTER ==== -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <h3>About</h3>
+        <p>I’m a web developer passionate about building responsive and modern websites with clean design.</p>
+      </div>
+      <div class="footer-content">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-content">
+        <h3>Follow Me</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 AKI. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- ==== SCRIPT ==== -->
+  
+  <script src="script.js"></script>
+</body>
+</html>
